@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<set xmlns:android="http://schemas.android.com/apk/res/android">
+
+    //se traslada de un punto A a un punto B
+    <translate
+        android:fromXDelta="0%"
+        android:fromYDelta="-30%"
+        android:duration="4000"/>  //esta en milisegundos, se carga en 4 segundos
+
+    //Se va desvaneciendo el color hasta llegar a casi desvanecido
+    <alpha
+        android:fromAlpha="1.0"
+        android:toAlpha="0.1"
+        android:duration="4000"/>  //en 4 segundos
+
+
+
+</set>
